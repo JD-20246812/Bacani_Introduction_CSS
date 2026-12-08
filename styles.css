@@ -1,0 +1,43 @@
+/* styles.css */
+
+/* Page-wide styles */
+body {
+    font-family: Arial, sans-serif;   /* Clean, readable font */
+    background-color: #f0f0f0;        /* Light gray background */
+    margin: 0;                        /* Remove default browser margin */
+    padding: 20px;                    /* Space around the content */
+}
+
+/* Heading styles */
+h1 {
+    color: #333;                      /* Dark gray text */
+    text-align: center;               /* Center the heading */
+}
+
+/* Paragraph styles */
+p {
+    color: #666;                      /* Medium gray text */
+    font-size: 16px;                  /* Standard readable size */
+}
+
+/* ---------- Optional CSS3 enhancements ---------- */
+
+/* Rounded corners, shadow, and a smooth hover transition on the heading */
+h1 {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;                          /* CSS3: rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);    /* CSS3: shadow */
+    transition: transform 0.3s ease;              /* CSS3: transition */
+}
+
+h1:hover {
+    transform: scale(1.03);                       /* Slightly grow on hover */
+}
+
+/* Center the paragraph in a card-like box */
+p {
+    max-width: 600px;
+    margin: 20px auto;
+    text-align: center;
+}
